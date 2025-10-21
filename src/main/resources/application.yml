@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: swagger-demo
+springdoc:
+  api-docs:
+    enabled: true
+  packagesToScan: com.example.demo
+  swagger-ui:
+    enabled: true
